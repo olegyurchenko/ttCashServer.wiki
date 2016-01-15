@@ -1,3 +1,4 @@
 Welcome to the ttCashServer wiki!
 
-* [[CashServerSpecificationRu | Cash Server protocol specification (ru)]]
+* [[CashServerSpecificationRu | Cash Server protocol specification (ru)]] 
+* [[CashServerSpecificationEn | Cash Server protocol specification (en)]]
